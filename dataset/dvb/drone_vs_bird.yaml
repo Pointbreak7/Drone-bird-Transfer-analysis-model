@@ -1,0 +1,8 @@
+names:
+  0: drone
+  1: bird
+nc: 2
+path: C:\Users\Haryksh Upadhyay\OneDrive\Desktop\Drone Vs Bird\dataset\dvb
+test: images/test
+train: images/train
+val: images/val
